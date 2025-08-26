@@ -18,7 +18,6 @@
     "newsTitle": "News & Announcements",
     "footerContactTitle": "Contact Us",
     "footerInstituteName": "School of Health Science and Technology",
-    "footerAddress": "1 Dai Co Viet, Hai Ba Trung, Hanoi, Vietnam",
     "footerLocationTitle": "Our Location",
     "footerLinksTitle": "Quick Links",
     "linkAbout": "About HST",
@@ -28,4 +27,5 @@
     "linkPolicy": "Privacy Policy",
     "linkSitemap": "Sitemap",
     "footerCopyright": "© 2025 School of Health Science and Technology. All rights reserved."
+
 }
